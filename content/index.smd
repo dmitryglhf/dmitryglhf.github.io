@@ -1,0 +1,102 @@
+---
+.title = "Home",
+.description = "Dmitry Gilemkhanov, ML Research Engineer at Postgres Professional and PhD student at ITMO University. Research on language models, agents and evaluation.",
+.date = .date("2026-12-12T00:00:00"),
+.layout = "index.shtml",
+.alternatives = [.{
+    .name = "sitemap",
+    .layout = "sitemap.xml",
+    .output = "sitemap.xml",
+    .type = "application/xml",
+}],
+.custom = .{
+    .tab = "home",
+    .works = [
+        .{
+            .art = "art/slonik.svg",
+            .venue = "Postgres Professional",
+            .year = "Nov 2026",
+            .title = "Slonik: Agentic Coding Models Trained in PostgreSQL Environments",
+            .paper = "https://huggingface.co/dglhf/Slonik/resolve/main/Slonik.pdf",
+            .authors = "Dmitry Gilemkhanov, Vladlen Popolitov, Saveliy Baturin, Dmitrii Tarasov, Oleg Bartunov",
+            .section = "slonik",
+            .bib = "bib/slonik.bib",
+            .links = [
+                .{ .name = "Models", .href = "https://huggingface.co/dglhf/Slonik" },
+            ],
+        },
+        .{
+            .art = "art/tsas.svg",
+            .venue = "SCALE Workshop at ICML",
+            .year = "2026",
+            .title = "On-Demand Multi-Agent Workflow Synthesis for Multimodal Long-Horizon Reasoning",
+            .paper = "https://openreview.net/forum?id=ac3KDIohlK",
+            .authors = "Dmitry Gilemkhanov, Jerzy Kamiński, Vadim Akhmerov",
+            .full = "Dmitry Gilemkhanov, Jerzy Kamiński, Vadim Akhmerov, Ivan Dubrovsky, Vadim A. Potemkin, Alina Borisovna Zhidkovskaya, Maria Zaitseva, Khairullin Artur, Kulin Nikita, Sergey Muravyov, Ilia Revin, Anna Kalyuzhnaya, Ravil Mussabayev, Alexander Boukhanovsky, Andrey Savchenko, Nikolay Nikitin",
+            .more = "13",
+            .section = "tsas",
+            .bib = "bib/tsas.bib",
+            .links = [
+            ],
+        },
+        .{
+            .art = "art/evolution.svg",
+            .venue = "GECCO Companion",
+            .year = "2026",
+            .title = "Evolving Multi-Agent Systems with Large Language Models: Surrogate Fitness Limitations and Empirical Insights",
+            .paper = "https://doi.org/10.1145/3795101.3814705",
+            .authors = "Vadim Akhmerov, Dmitry Gilemkhanov, Jerzy Kamiński",
+            .full = "Vadim Akhmerov, Dmitry Gilemkhanov, Jerzy Kamiński, Ivan Dubrovsky, Maria Zaitseva, Dmitrii Kuznechenko, Egor Rozhdestvenskiy, Danil Fedorov, Ilia Revin, Vadim Potemkin, Ravil Mussabayev, Alexander Boukhanovsky, Anna Kalyuzhnaya, Andrey Savchenko, Nikolay Nikitin",
+            .more = "12",
+            .section = "evolution",
+            .bib = "bib/evolution.bib",
+            .links = [
+            ],
+        },
+        .{
+            .art = "art/fedot.svg",
+            .venue = "AAMAS",
+            .year = "2026",
+            .title = "FEDOT.MAS: Generating Multi-Agent Systems for Complex Tasks with Multi-Stage Validation",
+            .paper = "https://www.ifaamas.org/Proceedings/aamas2026/pdfs/OOIG5670.pdf",
+            .authors = "Dmitry Gilemkhanov, Vadim A. Potemkin, Maria Zaitseva, Ilia Revin, Anna Kalyuzhnaya, Nikolay Nikitin",
+            .section = "fedot",
+            .bib = "bib/fedot.bib",
+            .links = [
+                .{ .name = "Code", .href = "https://github.com/ITMO-NSS-team/FEDOT.MAS-Demo" },
+                .{ .name = "Demo", .href = "https://www.youtube.com/watch?v=1w8bBWGHjeQ" },
+            ],
+        },
+        .{
+            .art = "art/madd.svg",
+            .venue = "Findings of EMNLP",
+            .year = "2025",
+            .title = "MADD: Multi-Agent Drug Discovery Orchestra",
+            .paper = "https://aclanthology.org/2025.findings-emnlp.367/",
+            .authors = "Gleb Vitalevich Solovev, Alina Borisovna Zhidkovskaya, Anastasia Orlova",
+            .full = "Gleb Vitalevich Solovev, Alina Borisovna Zhidkovskaya, Anastasia Orlova, Nina Gubina, Anastasia Vepreva, Rodion Golovinskii, Ilya Tonkii, Ivan Dubrovsky, Ivan Gurev, Dmitry Gilemkhanov, Denis Chistiakov, Timur A. Aliev, Ivan Poddiakov, Galina Zubkova, Ekaterina V. Skorb, Vladimir Vinogradov, Alexander Boukhanovsky, Nikolay Nikitin, Andrei Dmitrenko, Anna Kalyuzhnaya, Andrey Savchenko",
+            .more = "18",
+            .section = "madd",
+            .bib = "bib/madd.bib",
+            .links = [
+                .{ .name = "Code", .href = "https://github.com/sb-ai-lab/MADD" },
+            ],
+        },
+    ],
+},
+---
+
+[]($section.id('slonik'))
+After reinforcement learning, the model solved more PostgreSQL and Apache AGE coding tasks. It also outperformed its Qwen baseline on subsets of SWE-bench Verified and Terminal-Bench 2.0.
+
+[]($section.id('tsas'))
+The system breaks each task into steps and creates a team of specialized AI agents.
+
+[]($section.id('evolution'))
+On [GAIA](https://huggingface.co/datasets/gaia-benchmark/GAIA), the gains from optimizing multi-agent workflows depended on which model scored them.
+
+[]($section.id('fedot'))
+FEDOT.MAS turns a task description into a runnable agent workflow. It checks the code before execution and the result afterwards.
+
+[]($section.id('madd'))
+I applied automated machine learning (AutoML) to drug design as part of the MADD project.

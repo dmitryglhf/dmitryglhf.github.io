@@ -1,0 +1,45 @@
+.photo = "dmitry.jpg",
+.photo_large = "dmitry-large.jpg",
+.og_image = "art/fjord.png",
+.og_image_alt = "Pixel art of a golden sun over a fjord, snowcapped peaks and a cabin among pine trees.",
+.roles = [
+    .{
+        .title = "ML Research Engineer",
+        .org = "Postgres Professional",
+        .href = "https://postgrespro.com/",
+    },
+    .{
+        .title = "PhD student",
+        .org = "ITMO University",
+        .href = "https://en.itmo.ru/",
+    },
+],
+.bio = "I work on LLM post-training and reinforcement learning. I build agent harnesses, design rewards and develop methods for evaluating agents.",
+.links = [
+    .{
+        .label = "GitHub",
+        .href = "https://github.com/dmitryglhf",
+        .icon = "icons/github.svg",
+    },
+    .{
+        .label = "Google Scholar",
+        .href = "https://scholar.google.com/citations?user=vdKHb_MAAAAJ&hl=en",
+        .icon = "icons/googlescholar.svg",
+    },
+    .{
+        .label = "Hugging Face",
+        .href = "https://huggingface.co/dglhf",
+        .icon = "icons/huggingface.svg",
+    },
+    .{
+        .label = "Telegram",
+        .href = "https://t.me/dimaglhf",
+        .icon = "icons/telegram.svg",
+    },
+    .{
+        .label = "Email Dmitry",
+        .title = "me@dmitryglhf.ru",
+        .href = "mailto:me@dmitryglhf.ru",
+        .icon = "icons/mail.svg",
+    },
+],

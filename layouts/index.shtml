@@ -1,0 +1,71 @@
+<extend template="base.shtml">
+<head id="head">
+  <meta property="og:type" content="website">
+</head>
+<div id="column">
+  <h1 class="visually-hidden" :text="$site.title"></h1>
+  <div class="panels" data-active="$page.custom.get('tab')">
+    <section id="home" aria-label="Projects and publications" :loop="$site.page('').custom.get('works')">
+      <article class="paper">
+        <div class="paper-heading">
+          <img class="art" src="$site.asset($loop.it.get('art')).link()" alt="" width="40" height="40">
+          <div>
+            <div class="meta"><span :text="$loop.it.get('venue')"></span><span :text="$loop.it.get('year')"></span></div>
+            <h2><a href="$loop.it.get('paper')" :text="$loop.it.get('title')"></a></h2>
+          </div>
+        </div>
+        <div class="description" :html="$site.page('').contentSection($loop.it.get('section'))"></div>
+        <ctx :if="$loop.it.has('full')">
+          <details class="authors">
+            <summary>
+              <span class="short"><span :text="$loop.it.get('authors')"></span> and <span class="under" :text="$loop.it.get('more').suffix(' more')"></span></span>
+              <span class="long"><span :text="$loop.it.get('full')"></span> <span class="under">Show fewer</span></span>
+            </summary>
+          </details>
+        </ctx>
+        <ctx :if="$loop.it.has('full').not()">
+          <p class="authors" :text="$loop.it.get('authors')"></p>
+        </ctx>
+        <div class="resources">
+          <a href="$loop.it.get('paper')">Paper</a>
+          <ctx :loop="$loop.it.get('links')">
+            <a href="$loop.it.get('href')" :text="$loop.it.get('name')"></a>
+          </ctx>
+          <a href="$site.asset($loop.it.get('bib')).link()" download>BibTeX</a>
+        </div>
+      </article>
+    </section>
+    <section id="cv" aria-label="Work experience" :loop="$site.page('cv').custom.get('entries')">
+      <article class="position">
+        <div class="meta">
+          <span :text="$loop.it.get('date')"></span>
+          <ctx :if="$loop.it.has('org')">
+            <a class="employer" href="$loop.it.get('url')">
+              <img src="$site.asset($loop.it.get('logo')).link()" alt="" width="16" height="16">
+              <span :text="$loop.it.get('org')"></span>
+            </a>
+          </ctx>
+          <ctx :if="$loop.it.has('field')">
+            <div :text="$loop.it.get('field')"></div>
+          </ctx>
+          <span class="location" :text="$loop.it.get('location')"></span>
+        </div>
+        <ctx :html="$site.page('cv').contentSection($loop.it.get('section'))"></ctx>
+      </article>
+    </section>
+    <section id="blog" aria-label="Blog">
+      <ctx :loop="$site.page('blog').subpages()">
+        <article class="post-link">
+          <div class="meta">
+            <span :text="$loop.it.date.format('January 2, 2006')"></span>
+            <span :if="$loop.it.draft">Draft</span>
+          </div>
+          <h2><a href="$loop.it.link()" :text="$loop.it.title"></a></h2>
+          <p class="description" :text="$loop.it.description"></p>
+        </article>
+      </ctx>
+      <p class="empty" :if="$site.page('blog').subpages().len.eq(0)">No posts yet.</p>
+      <a class="subscribe" href="/blog/index.xml">Subscribe via RSS</a>
+    </section>
+  </div>
+</div>

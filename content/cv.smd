@@ -1,0 +1,63 @@
+---
+.title = "CV",
+.description = "Dmitry Gilemkhanov's work experience.",
+.date = .date("2026-12-12T00:00:00"),
+.layout = "index.shtml",
+.custom = .{
+    .tab = "cv",
+    .entries = [
+        .{
+            .date = "Jul 2026 - Present",
+            .org = "Postgres Professional",
+            .url = "https://postgrespro.com/",
+            .logo = "employers/postgrespro.png",
+            .location = "Saint Petersburg, Russia",
+            .section = "postgrespro",
+        },
+        .{
+            .date = "Nov 2024 - Jul 2026",
+            .org = "ITMO University",
+            .url = "https://en.itmo.ru/",
+            .logo = "employers/itmo.png",
+            .location = "Saint Petersburg, Russia",
+            .section = "itmo",
+        },
+        .{
+            .date = "Jan 2024 - Jul 2024",
+            .org = "Topomatic",
+            .url = "https://topomatic.ru/",
+            .logo = "employers/topomatic.png",
+            .location = "Saint Petersburg, Russia",
+            .section = "topomatic",
+        },
+        .{
+            .date = "Jul 2022 - Aug 2023",
+            .field = "Civil Engineering",
+            .location = "Saint Petersburg, Russia",
+            .section = "civil-engineering",
+        },
+    ],
+},
+---
+
+[]($section.id('postgrespro'))
+# ML Research Engineer
+
+Post-training and evaluation of coding agents on PostgreSQL development tasks.
+
+[]($section.id('itmo'))
+# Research Engineer
+
+Maintained [FEDOT](https://github.com/aimclub/FEDOT), an open-source AutoML framework.
+Built and evaluated LLM-based multi-agent systems at NSS Lab.
+
+[]($section.id('topomatic'))
+# Software Engineering Intern
+
+Built a C# plugin that used a CAD API to process geometry for road and railway design.
+
+[]($section.id('civil-engineering'))
+# Assistant Structural Design Engineer
+
+Designed reinforced concrete buildings in Autodesk Revit and AutoCAD.
+Performed structural calculations and developed a C# add-in for Revit.

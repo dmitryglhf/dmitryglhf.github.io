@@ -1,0 +1,13 @@
+---
+.title = "Blog",
+.description = "Technical notes on training and evaluating language models.",
+.date = .date("2026-12-12T00:00:00"),
+.layout = "index.shtml",
+.custom = .{ .tab = "blog" },
+.alternatives = [.{
+    .name = "rss",
+    .layout = "blog.xml",
+    .output = "index.xml",
+    .type = "application/rss+xml",
+}],
+---
