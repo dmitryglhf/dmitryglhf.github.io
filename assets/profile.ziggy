@@ -1,5 +1,5 @@
-.photo = "dmitry.jpg",
-.photo_large = "dmitry-large.jpg",
+.photo = "me.jpg",
+.photo_large = "me-large.jpg",
 .og_image = "art/fjord.png",
 .og_image_alt = "Pixel art of a golden sun over a fjord, snowcapped peaks and a cabin among pine trees.",
 .roles = [
